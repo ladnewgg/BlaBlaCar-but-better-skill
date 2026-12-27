@@ -1,4 +1,4 @@
-# BlaBlaCar, but better
+# BlaBlaCar but better
 
 A Claude skill that creates your BlaBlaCar rides as a driver, with stops that don't ruin your trip.
 
@@ -15,8 +15,8 @@ BlaBlaCar suggests stops for you. Some are good, others add a long detour or lan
 
 ## Install
 
-- **Claude Code:** copy or symlink `blablacar-ride/` into `~/.claude/skills/`.
-- **Claude app:** zip the `blablacar-ride/` folder and upload it as a skill.
+- **Claude Code:** copy or symlink `blablacar-but-better/` into `~/.claude/skills/`.
+- **Claude app:** zip the `blablacar-but-better/` folder and upload it as a skill.
 
 Claude needs a browser it can control, and you need a BlaBlaCar account. You enter your password and any email code yourself.
 

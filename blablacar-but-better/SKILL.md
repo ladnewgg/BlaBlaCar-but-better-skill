@@ -1,9 +1,9 @@
 ---
-name: blablacar-ride
+name: blablacar-but-better
 description: "Create a BlaBlaCar ride as a driver: choose stops with short detours, check them in Google Maps, compare prices, publish after a yes. Use to offer, post or plan a ride or trajet on BlaBlaCar."
 ---
 
-# BlaBlaCar ride
+# BlaBlaCar but better
 
 Create a ride for a driver with as few questions as possible. The main job is choosing good stops: BlaBlaCar's own suggestions are sometimes good, but often mean a long detour or a point where nobody can wait. Choose the stops yourself, then prove the detour in Google Maps.
 
